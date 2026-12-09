@@ -1,0 +1,35 @@
+{
+  "arquivo": "CAEST_Radar_V3_CSV_Originais.html",
+  "sha256": "b5b6bda38fb2800b57cbaacc3308072ba1cbf2e2160c213acb613cbde499020c",
+  "status": "Audience.csv: audiência importada (6 faixas etárias, 10 cidades, 6 países).\nFeb-28-2026_Nov-08-2026_1480283953982101.csv: 47 registros/itens de posts. 0 linhas ignoradas ou IDs duplicados (última ocorrência mantida).\nFollows.csv: 122 registros/itens de follows. Somente esta métrica foi substituída; outras séries foram preservadas.\nInteractions.csv: 254 registros/itens de interactions. Somente esta métrica foi substituída; outras séries foram preservadas.\nLink clicks.csv: 254 registros/itens de clicks. Somente esta métrica foi substituída; outras séries foram preservadas.\nReach.csv: 254 registros/itens de reach. Somente esta métrica foi substituída; outras séries foram preservadas.\nTop content formats.csv: 2 registros/itens de formats. Escopo agregado não confirmado.\nViews.csv: 254 registros/itens de views. Somente esta métrica foi substituída; outras séries foram preservadas.\nVisits.csv: 254 registros/itens de visits. Somente esta métrica foi substituída; outras séries foram preservadas.",
+  "filtros": {
+    "conta": "",
+    "inicio": null,
+    "fim": null
+  },
+  "cartoes": {
+    "postKpis": {
+      "Publicações": "47",
+      "Visualizações": "111.801",
+      "Alcance somado": "16.469",
+      "Interações calculadas": "3.735",
+      "Engajamento ponderado": "4,4%",
+      "Compartilhamentos": "648",
+      "Salvamentos": "16",
+      "Maior intervalo": "28 dias"
+    },
+    "dailyKpis": {
+      "Visualizações": "83.723",
+      "Alcance diário somado": "25.830",
+      "Interações": "4.404",
+      "Visitas ao perfil": "847",
+      "Cliques em links": "37",
+      "Follows registrados": "282"
+    },
+    "audienceKpis": {
+      "Seguidores": "254",
+      "Mulheres": "60,7%",
+      "Homens": "39,3%"
+    }
+  }
+}

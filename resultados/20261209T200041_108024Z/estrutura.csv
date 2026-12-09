@@ -1,0 +1,41 @@
+﻿secao;campo;tipo;linhas;ausentes;distintos_brutos;invalidos;negativos
+seguidores;total;contagem;1;0;1;0;0
+idades;Age;texto;6;0;6;0;0
+idades;Women;percentual;6;0;6;0;0
+idades;Men;percentual;6;0;5;0;0
+cidades;Top cities;texto;10;0;10;0;0
+cidades;Value;percentual;10;0;8;0;0
+paises;Top countries;texto;6;0;6;0;0
+paises;Value;percentual;6;0;3;0;0
+posts;Post ID;texto;47;0;47;0;0
+posts;Account ID;texto;47;0;6;0;0
+posts;Account username;texto;47;0;6;0;0
+posts;Account name;texto;47;9;5;0;0
+posts;Description;texto;47;3;38;0;0
+posts;Duration (sec);contagem;47;0;32;0;0
+posts;Publish time;data;47;0;47;0;0
+posts;Permalink;texto;47;0;47;0;0
+posts;Post type;texto;47;0;3;0;0
+posts;Data comment;texto;47;47;0;0;0
+posts;Date;texto;47;0;1;0;0
+posts;Views;contagem;47;0;47;0;0
+posts;Reach;contagem;47;25;22;0;0
+posts;Likes;contagem;47;0;31;0;0
+posts;Shares;contagem;47;0;23;0;0
+posts;Follows;contagem;47;25;4;0;0
+posts;Comments;contagem;47;0;14;0;0
+posts;Saves;contagem;47;0;4;0;0
+follows;Date;data;122;0;122;0;0
+follows;Primary;contagem;122;0;10;0;0
+interactions;Date;data;254;0;254;0;0
+interactions;Primary;contagem;254;0;59;0;0
+clicks;Date;data;254;0;254;0;0
+clicks;Primary;contagem;254;0;6;0;0
+reach;Date;data;254;0;254;0;0
+reach;Primary;contagem;254;0;108;0;0
+formats;Stories;contagem;1;0;1;0;0
+formats;Posts;contagem;1;0;1;0;0
+views;Date;data;254;0;254;0;0
+views;Primary;contagem;254;0;175;0;0
+visits;Date;data;254;0;254;0;0
+visits;Primary;contagem;254;0;22;0;0

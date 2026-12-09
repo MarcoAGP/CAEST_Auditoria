@@ -1,0 +1,744 @@
+{
+  "Todos os perfis e período integral": [
+    {
+      "secao": "postKpis",
+      "indicador": "Publicações",
+      "python": "47",
+      "python_exibido": "47",
+      "painel": "47",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Visualizações",
+      "python": "111801",
+      "python_exibido": "111.801",
+      "painel": "111.801",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Alcance somado",
+      "python": "16469",
+      "python_exibido": "16.469",
+      "painel": "16.469",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Interações calculadas",
+      "python": "3735",
+      "python_exibido": "3.735",
+      "painel": "3.735",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Engajamento ponderado",
+      "python": "4.438642297650130548302872063",
+      "python_exibido": "4,4%",
+      "painel": "4,4%",
+      "diferenca_painel_menos_bruto": "-0.038642297650130548302872063",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Compartilhamentos",
+      "python": "648",
+      "python_exibido": "648",
+      "painel": "648",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Salvamentos",
+      "python": "16",
+      "python_exibido": "16",
+      "painel": "16",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Maior intervalo",
+      "python": "28",
+      "python_exibido": "28",
+      "painel": "28 dias",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Visualizações",
+      "python": "83723",
+      "python_exibido": "83.723",
+      "painel": "83.723",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Alcance diário somado",
+      "python": "25830",
+      "python_exibido": "25.830",
+      "painel": "25.830",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Interações",
+      "python": "4404",
+      "python_exibido": "4.404",
+      "painel": "4.404",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Visitas ao perfil",
+      "python": "847",
+      "python_exibido": "847",
+      "painel": "847",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Cliques em links",
+      "python": "37",
+      "python_exibido": "37",
+      "painel": "37",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Follows registrados",
+      "python": "282",
+      "python_exibido": "282",
+      "painel": "282",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "audienceKpis",
+      "indicador": "Seguidores",
+      "python": "254",
+      "python_exibido": "254",
+      "painel": "254",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    }
+  ],
+  "Incluir as duas extremidades no mesmo dia": [
+    {
+      "secao": "postKpis",
+      "indicador": "Publicações",
+      "python": "4",
+      "python_exibido": "4",
+      "painel": "4",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Visualizações",
+      "python": "2838",
+      "python_exibido": "2.838",
+      "painel": "2.838",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Alcance somado",
+      "python": "1733",
+      "python_exibido": "1.733",
+      "painel": "1.733",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Interações calculadas",
+      "python": "141",
+      "python_exibido": "141",
+      "painel": "141",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Engajamento ponderado",
+      "python": "8.136180034622042700519330641",
+      "python_exibido": "8,1%",
+      "painel": "8,1%",
+      "diferenca_painel_menos_bruto": "-0.036180034622042700519330641",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Compartilhamentos",
+      "python": "44",
+      "python_exibido": "44",
+      "painel": "44",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Salvamentos",
+      "python": "1",
+      "python_exibido": "1",
+      "painel": "1",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Maior intervalo",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Visualizações",
+      "python": "1593",
+      "python_exibido": "1.593",
+      "painel": "1.593",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Alcance diário somado",
+      "python": "497",
+      "python_exibido": "497",
+      "painel": "497",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Interações",
+      "python": "182",
+      "python_exibido": "182",
+      "painel": "182",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Visitas ao perfil",
+      "python": "24",
+      "python_exibido": "24",
+      "painel": "24",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Cliques em links",
+      "python": "0",
+      "python_exibido": "0",
+      "painel": "0",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Follows registrados",
+      "python": "1",
+      "python_exibido": "1",
+      "painel": "1",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "audienceKpis",
+      "indicador": "Seguidores",
+      "python": "254",
+      "python_exibido": "254",
+      "painel": "254",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    }
+  ],
+  "Período sem registros": [
+    {
+      "secao": "postKpis",
+      "indicador": "Publicações",
+      "python": "0",
+      "python_exibido": "0",
+      "painel": "0",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Visualizações",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Alcance somado",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Interações calculadas",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Engajamento ponderado",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Compartilhamentos",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Salvamentos",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "postKpis",
+      "indicador": "Maior intervalo",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Visualizações",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Alcance diário somado",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Interações",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Visitas ao perfil",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Cliques em links",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "dailyKpis",
+      "indicador": "Follows registrados",
+      "python": "",
+      "python_exibido": "—",
+      "painel": "—",
+      "diferenca_painel_menos_bruto": null,
+      "resultado": "AMBOS SEM VALOR"
+    },
+    {
+      "secao": "audienceKpis",
+      "indicador": "Seguidores",
+      "python": "254",
+      "python_exibido": "254",
+      "painel": "254",
+      "diferenca_painel_menos_bruto": "0",
+      "resultado": "CONFERE"
+    }
+  ],
+  "ranking": {
+    "html": [
+      [
+        "2026-10-17",
+        "75"
+      ],
+      [
+        "2026-11-05",
+        "46"
+      ],
+      [
+        "2026-06-16",
+        "15"
+      ],
+      [
+        "2026-06-22",
+        "14"
+      ],
+      [
+        "2026-06-12",
+        "12"
+      ],
+      [
+        "2026-06-22",
+        "11"
+      ],
+      [
+        "2026-06-22",
+        "10"
+      ],
+      [
+        "2026-06-19",
+        "10"
+      ],
+      [
+        "2026-06-19",
+        "10"
+      ],
+      [
+        "2026-06-22",
+        "9"
+      ]
+    ],
+    "python": [
+      [
+        "2026-10-17",
+        "75"
+      ],
+      [
+        "2026-11-05",
+        "46"
+      ],
+      [
+        "2026-06-16",
+        "15"
+      ],
+      [
+        "2026-06-22",
+        "14"
+      ],
+      [
+        "2026-06-12",
+        "12"
+      ],
+      [
+        "2026-06-22",
+        "11"
+      ],
+      [
+        "2026-06-22",
+        "10"
+      ],
+      [
+        "2026-06-19",
+        "10"
+      ],
+      [
+        "2026-06-19",
+        "10"
+      ],
+      [
+        "2026-06-22",
+        "9"
+      ]
+    ]
+  },
+  "reimportacao": {
+    "perfil_inicial": "caest.unemat.aia.roo",
+    "perfil_automatico": "caest.unemat.aia.roo",
+    "antes": {
+      "postKpis": {
+        "Publicações": "22",
+        "Visualizações": "25.416",
+        "Alcance somado": "16.469",
+        "Interações calculadas": "731",
+        "Engajamento ponderado": "4,4%",
+        "Compartilhamentos": "265",
+        "Salvamentos": "16",
+        "Maior intervalo": "72 dias"
+      },
+      "dailyKpis": {
+        "Visualizações": "83.723",
+        "Alcance diário somado": "25.830",
+        "Interações": "4.404",
+        "Visitas ao perfil": "847",
+        "Cliques em links": "37",
+        "Follows registrados": "282"
+      },
+      "audienceKpis": {
+        "Seguidores": "254",
+        "Mulheres": "60,7%",
+        "Homens": "39,3%"
+      }
+    },
+    "depois_com_mesmo_filtro": {
+      "postKpis": {
+        "Publicações": "22",
+        "Visualizações": "25.416",
+        "Alcance somado": "16.469",
+        "Interações calculadas": "731",
+        "Engajamento ponderado": "4,4%",
+        "Compartilhamentos": "265",
+        "Salvamentos": "16",
+        "Maior intervalo": "72 dias"
+      },
+      "dailyKpis": {
+        "Visualizações": "83.723",
+        "Alcance diário somado": "25.830",
+        "Interações": "4.404",
+        "Visitas ao perfil": "847",
+        "Cliques em links": "37",
+        "Follows registrados": "282"
+      },
+      "audienceKpis": {
+        "Seguidores": "254",
+        "Mulheres": "60,7%",
+        "Homens": "39,3%"
+      }
+    }
+  },
+  "Excluir alcance zero ou ausente da taxa": {
+    "linhas": [
+      [
+        "1",
+        "controle",
+        "04/23/2026 06:30",
+        "IG reel",
+        200,
+        100,
+        6,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        "2",
+        "controle",
+        "04/23/2026 06:30",
+        "IG reel",
+        200,
+        0,
+        26,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        "3",
+        "controle",
+        "04/23/2026 06:30",
+        "IG reel",
+        200,
+        "",
+        16,
+        2,
+        1,
+        1,
+        0
+      ]
+    ],
+    "colunas": [
+      "Post ID",
+      "Account username",
+      "Publish time",
+      "Post type",
+      "Views",
+      "Reach",
+      "Likes",
+      "Shares",
+      "Comments",
+      "Saves",
+      "Follows"
+    ],
+    "esperado": {
+      "Interações calculadas": "60",
+      "Alcance somado": "100",
+      "Engajamento ponderado": "10,0%"
+    },
+    "html": {
+      "Publicações": "3",
+      "Visualizações": "600",
+      "Alcance somado": "100",
+      "Interações calculadas": "60",
+      "Engajamento ponderado": "10,0%",
+      "Compartilhamentos": "6",
+      "Salvamentos": "3",
+      "Maior intervalo": "—"
+    },
+    "python": {
+      "Alcance somado": "100",
+      "Interações calculadas": "60",
+      "Engajamento ponderado": "10,0%"
+    }
+  },
+  "Excluir interação incompleta das duas somas da taxa": {
+    "linhas": [
+      [
+        "1",
+        "controle",
+        "04/23/2026 06:30",
+        "IG reel",
+        200,
+        100,
+        6,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        "2",
+        "controle",
+        "04/23/2026 06:30",
+        "IG reel",
+        200,
+        300,
+        "",
+        2,
+        1,
+        1,
+        0
+      ]
+    ],
+    "colunas": [
+      "Post ID",
+      "Account username",
+      "Publish time",
+      "Post type",
+      "Views",
+      "Reach",
+      "Likes",
+      "Shares",
+      "Comments",
+      "Saves",
+      "Follows"
+    ],
+    "esperado": {
+      "Interações calculadas": "10",
+      "Alcance somado": "400",
+      "Engajamento ponderado": "10,0%"
+    },
+    "html": {
+      "Publicações": "2",
+      "Visualizações": "400",
+      "Alcance somado": "400",
+      "Interações calculadas": "10",
+      "Engajamento ponderado": "10,0%",
+      "Compartilhamentos": "4",
+      "Salvamentos": "2",
+      "Maior intervalo": "—"
+    },
+    "python": {
+      "Alcance somado": "400",
+      "Interações calculadas": "10",
+      "Engajamento ponderado": "10,0%"
+    }
+  },
+  "serie_controle": {
+    "dados": [
+      [
+        "Views"
+      ],
+      [
+        "Date",
+        "Primary"
+      ],
+      [
+        "2026-04-01",
+        "3"
+      ],
+      [
+        "2026-04-01",
+        "7"
+      ],
+      [
+        "2026-04-02",
+        "-5"
+      ],
+      [
+        "2026-02-30",
+        "300"
+      ]
+    ],
+    "html": "7",
+    "python": 7,
+    "alertas": [
+      [
+        "views",
+        4,
+        "Date",
+        "data inválida",
+        "2026-02-30"
+      ],
+      [
+        "views",
+        3,
+        "Primary",
+        "negativo",
+        "-5"
+      ],
+      [
+        "views",
+        2,
+        "dia",
+        "chave repetida",
+        "2026-04-01 00:00:00"
+      ]
+    ]
+  }
+}

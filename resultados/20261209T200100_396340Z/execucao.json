@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-09T20:01:00.396340+00:00",
+  "sistema": "macOS-10.16-x86_64-i386-64bit-Mach-O",
+  "arquitetura": "x86_64",
+  "versoes": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pytz": "2025.2",
+    "tzdata": "2025.2",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "playwright": "1.55.0",
+    "greenlet": "3.2.4",
+    "pyee": "13.0.0",
+    "typing-extensions": "4.15.0"
+  },
+  "sha256_script": "9bcd25f69190dffdae5945dcbbeaae0020af38d98484f0a2db7ddc4765b3d167",
+  "filtros": {
+    "conta": "caest.unemat.aia.roo",
+    "inicio": null,
+    "fim": null
+  },
+  "estado": "SOMENTE PYTHON",
+  "taxa": {
+    "n": 22,
+    "interacoes": 731,
+    "alcance": 16469,
+    "percentual": "4.438642297650130548302872063"
+  },
+  "concordancias_numericas": 0,
+  "testes_aprovados": 0
+}

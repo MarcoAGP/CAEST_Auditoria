@@ -1,0 +1,10 @@
+﻿arquivo;bytes;sha256;modificado_utc;tipo;codificacao;separador;cabecalho;linhas_logicas;registros;inicio;fim;dias_distintos
+Audience.csv;1680;f1c4a968cbea9e4d62af5683b82824929012f0afbe12ec5fbd5381bec29963c0;2026-12-09T16:13:02+00:00;audience;utf-16;,;seguidores | idades | cidades | paises;31;23;;;
+Feb-28-2026_Nov-08-2026_1480283953982101.csv;42985;6f21f796bc4abded3d78e4fa5268f393447e4f92a34f1ff4c3703719ef828f57;2026-12-09T16:13:02+00:00;posts;utf-8-sig;,;Post ID | Account ID | Account username | Account name | Description | Duration (sec) | Publish time | Permalink | Post type | Data comment | Date | Views | Reach | Likes | Shares | Follows | Comments | Saves;48;47;2026-04-23;2026-11-06;36,0
+Follows.csv;6440;f1a9e0b57afdeea64b3e7d7c5627946f29644c2ab141c01c4f8df2ee143835aa;2026-12-09T16:13:02+00:00;follows;utf-16;,;Date | Primary;124;122;2026-03-06;2026-11-09;122,0
+Interactions.csv;13486;4b73271dbc988a844e09cb16926e0488553d50af1b5449b3afb34a5a83f7ac21;2026-12-09T16:13:02+00:00;interactions;utf-16;,;Date | Primary;256;254;2026-03-01;2026-11-09;254,0
+Link clicks.csv;13308;bd37fe70a0dc3504862293ae2fcdb5e0f12eff5022a270f5279eb1af09eb435e;2026-12-09T16:13:02+00:00;clicks;utf-16;,;Date | Primary;256;254;2026-03-01;2026-11-09;254,0
+Reach.csv;13746;6bbf32ca9431775d221cff43ac096342abfc743e8235f507f34067900a22e2db;2026-12-09T16:13:02+00:00;reach;utf-16;,;Date | Primary;256;254;2026-03-01;2026-11-09;254,0
+Top content formats.csv;114;d7936c29be3d70bda4dcff69dc962d37cbee70b42559ab4d98da48d8ef2ded12;2026-12-09T16:13:02+00:00;formats;utf-16;,;Stories | Posts;3;1;;;
+Views.csv;14004;c078cf20d33fd3b81f759a09552c43c5ee4ccfa9266b619e20ff4ba586d2a573;2026-12-09T16:13:02+00:00;views;utf-16;,;Date | Primary;256;254;2026-03-01;2026-11-09;254,0
+Visits.csv;13348;02fa092eea552851c985003ed3c0af8a838041ab11c5810002449c576a89cdcb;2026-12-09T16:13:02+00:00;visits;utf-16;,;Date | Primary;256;254;2026-03-01;2026-11-09;254,0

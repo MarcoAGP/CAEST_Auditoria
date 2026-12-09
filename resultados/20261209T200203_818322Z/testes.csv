@@ -1,0 +1,13 @@
+﻿caso;acao;resultado;evidencia
+1;Importar nove relatórios, formatos e audiência;PASSOU;Relatório separado, escopo não confirmado, sem filtro: Stories 500 · Posts 47. Não somar às publicações.
+2;Conferir os 15 cartões no recorte solicitado;PASSOU;15 concordâncias numéricas
+3;Todos os perfis e período integral;PASSOU;Perfil todos, início até fim. 47 publicações. 
+4;Incluir as duas extremidades no mesmo dia;PASSOU;Perfil todos, 2026-06-22 até 2026-06-22. 4 publicações. 
+5;Período sem registros;PASSOU;Perfil todos, 2026-11-10 até 2026-11-10. 0 publicações. 
+6;Ordenar por compartilhamentos;PASSOU;10 linhas comparadas por data e valor
+7;Preservar a cobertura parcial de follows;PASSOU;122/254 datas com dados
+8;Reimportar Views sem acumular valores;PASSOU;Cartões comparados sob o mesmo filtro. O painel selecionou caest.unemat.aia.roo ao importar. Filtro original reaplicado.
+9;Excluir alcance zero ou ausente da taxa;PASSOU;{'Interações calculadas': '60', 'Alcance somado': '100', 'Engajamento ponderado': '10,0%'}
+10;Excluir interação incompleta das duas somas da taxa;PASSOU;{'Interações calculadas': '10', 'Alcance somado': '400', 'Engajamento ponderado': '10,0%'}
+11;Manter última data válida e rejeitar negativos e data impossível;PASSOU;Esperado 7, Python 7, HTML 7
+12;Limpar e restaurar os originais;PASSOU;Restauração do recorte inicial
