@@ -1,6 +1,6 @@
 # CAEST | Recálculo independente do Instagram
 
-O pacote contém os nove CSVs analisados, o CAEST_Radar_V3_CSV_Originais.html, o código auditoria.py, as dependências e uma execução documentada em exemplo/. Abra relatorio.html dentro de exemplo/ para ver o resultado antes de instalar. A pasta resultados/ será criada na sua primeira execução. Os relatórios são locais.
+O pacote contém os nove CSVs analisados, o CAEST_Radar_V3_CSV_Originais.html, o código auditoria.py, as dependências. A pasta resultados/ será criada na sua primeira execução. Os relatórios são locais.
 
 ## Instalação no MacBook Intel sem Homebrew
 
@@ -49,7 +49,7 @@ Todos os comandos seguintes chamam o Python do ambiente explicitamente. Isso per
 
 Espere Python 3.13.5, x86_64, pandas 2.2.3 e NumPy 2.2.6. O modo --so-python permite inspecionar dados, tabelas e cálculos sem abrir o navegador. A coluna de comparação ficará PENDENTE e os testes ainda estarão por executar. A versão do Python e a do pandas são verificadas pelo script.
 
-1. Para completar o percurso da Figura 1, instale a automação e o Chromium.
+1. Para completar o percurso, instale a automação e o Chromium.
 
 ```bash
 .venv-caest/bin/python -m pip install --only-binary=:all: -r requirements-painel.txt
@@ -76,10 +76,10 @@ Guarde entre aspas os caminhos que contêm espaços. O padrão usa a conta caest
 .venv-caest/bin/python auditoria.py --conta todas
 .venv-caest/bin/python auditoria.py --conta bibliotecaunematroo
 .venv-caest/bin/python auditoria.py --dados "$HOME/Downloads/Nova exportacao" --saida resultados_novos
-.venv-caest/bin/python auditoria.py --painel "$HOME/Downloads/CAEST_Radar_V3_Corrigido.html"
+.venv-caest/bin/python auditoria.py --painel "$HOME/Downloads/CAEST_Radar_V2_CSV_Originais.html"
 ```
 
-Em --dados informe uma pasta com um único lote de nove CSVs originais em inglês, sem abrir e salvar previamente no Excel. O arquivo de posts pode mudar de nome. Mantenha os títulos internos e as colunas. A pasta de saída deve ficar fora da pasta de dados. O programa rejeita relatórios desconhecidos, repetidos, ausentes e cabeçalhos incompatíveis. As versões Radar Pizza e V3 Corrigido foram verificadas. Outros painéis podem exigir ajustes nos seletores e nomes dos cartões em CARDS, extract, filters e upload. Use somente um HTML local que você conhece.
+Em --dados informe uma pasta com um único lote de nove CSVs originais em inglês, sem abrir e salvar previamente no Excel. O arquivo de posts pode mudar de nome. Mantenha os títulos internos e as colunas. A pasta de saída deve ficar fora da pasta de dados. O programa rejeita relatórios desconhecidos, repetidos, ausentes e cabeçalhos incompatíveis. As versões CAEST_Radar_V3_CSV_Originais foram verificadas. Outros painéis podem exigir ajustes nos seletores e nomes dos cartões em CARDS, extract, filters e upload. Use somente um HTML local que você conhece.
 
 | Arquivo ou cabeçalho                                      | Conteúdo                                                       |
 | --------------------------------------------------------- | -------------------------------------------------------------- |
@@ -92,7 +92,7 @@ Os oito relatórios resumidos deste lote estão em UTF-16 com indicação sep=, 
 
 ## O que a conferência mede
 
-A Figura 1 informa os totais de indicadores e testes. A seleção abaixo operacionaliza esses totais para os nove CSVs. A execução de referência usa o CAEST Radar com gráficos de pizza. Os números são reproduzidos em pandas antes de o navegador receber os arquivos. O Playwright lê os cartões exibidos no HTML por seção e rótulo, sem consultar variáveis ou chamar fórmulas internas para obter os resultados esperados.
+A seleção abaixo operacionaliza os totais de indicadores e testes para os nove CSVs. A execução de referência usa o CAEST_Radar_V3_CSV_Originais. Os números são reproduzidos em pandas antes de o navegador receber os arquivos. O Playwright lê os cartões exibidos no HTML por seção e rótulo, sem consultar variáveis ou chamar fórmulas internas para obter os resultados esperados.
 
 | Nº  | Indicador                    | Operação                                                       | Resultado de referência |
 | --- | ---------------------------- | -------------------------------------------------------------- | ----------------------: |
